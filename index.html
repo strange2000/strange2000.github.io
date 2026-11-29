@@ -150,7 +150,7 @@
         <div class="body">
           <h3>awesome-dsh <code>生态地图</code></h3>
           <p>
-            把 21 条 issue 里<strong>有规律的部分</strong>整理成一份地图：六类反复出现的缺陷模式、十条发布前自查、一个排障顺序。
+            把 22 条 issue 里<strong>有规律的部分</strong>整理成一份地图：六类反复出现的缺陷模式、十条发布前自查、一个排障顺序。
             每个项目标注验证到哪一层，每条判据都能用一条命令验证 —— 写插件的和用插件的都能直接动手。
           </p>
           <ul class="facts">
@@ -164,9 +164,9 @@
       </article>
 
       <article class="card">
-        <a class="thumb" href="https://github.com/strange2000/dsh-repro"><img src="assets/dsh-repro.png" alt="dsh-repro：21 条索引 · 6 套材料 · 7 份报告" loading="lazy"></a>
+        <a class="thumb" href="https://github.com/strange2000/dsh-repro"><img src="assets/dsh-repro.png" alt="dsh-repro：22 条索引 · 7 套材料 · 8 份报告" loading="lazy"></a>
         <div class="body">
-          <h3>dsh-repro <code>21 条索引 · 6 套材料</code></h3>
+          <h3>dsh-repro <code>22 条索引 · 7 套材料</code></h3>
           <p>
             报上游 issue 时不只描述现象：材料配只读取证脚本（真实数据库、日志、安装目录）、
             可重跑的对照实验，以及最小修法建议。零依赖，脚本自带 <code>--selftest</code> ——
@@ -232,6 +232,44 @@
           </ul>
           <div class="tags"><span class="tag">MIT</span><span class="tag">curl + shell</span><span class="tag">EN / 中文</span></div>
           <p style="margin:16px 0 0"><a class="go" href="https://github.com/strange2000/resource-search-lite">看用法 →</a></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="https://github.com/strange2000/link-tidy"><img src="assets/link-tidy.png" alt="link-tidy：把散落的网盘分享链接整理成清单" loading="lazy"></a>
+        <div class="body">
+          <h3>link-tidy <code>链接整理</code></h3>
+          <p>
+            把聊天记录里散落的网盘分享链接<strong>整段粘进去</strong>，自动识别盘类型、去重、
+            把提取码配回对应那条，最后导出成 Markdown 清单。一个 <code>index.html</code> 搞定，
+            没有服务器、没有构建、没有依赖。
+          </p>
+          <ul class="facts">
+            <li>9 种网盘一次认出：夸克 / 百度 / 阿里云盘 / UC / 115 / 天翼 / 迅雷 / 123 / PikPak</li>
+            <li>「提取码: x9k2」这类文字会挂回对应链接，导出时拼成 <code>pwd=</code></li>
+            <li>纯本地：没有 fetch、没有统计、没有账号；关掉页面内容还在</li>
+          </ul>
+          <div class="tags"><span class="tag">MIT</span><span class="tag">13 KB 单文件</span><span class="tag">不联网</span></div>
+          <p style="margin:16px 0 0"><a class="go" href="https://github.com/strange2000/link-tidy">看用法 →</a></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="https://github.com/strange2000/reading-density"><img src="assets/reading-density.png" alt="reading-density：放大字号后一屏仍能装下更多字" loading="lazy"></a>
+        <div class="body">
+          <h3>reading-density <code>阅读密度</code></h3>
+          <p>
+            浏览器自带的「文字大小」只能<strong>整体放大</strong>：字号变大，行距跟着按比例变大，
+            一屏能看的字反而更少。这个扩展把<strong>字号</strong>和<strong>间距</strong>拆成两个独立的旋钮 ——
+            同样把字放大 31%，浏览器要少看四成内容，这里只少两成半。小米浏览器扩展（Manifest V3）。
+          </p>
+          <ul class="facts">
+            <li>只改字号 / 行高 / 段距，不动任何布局，所以不会把网站搞塌</li>
+            <li>代码块字号固定 13px，避免横向溢出</li>
+            <li>纯本地：不联网、不上传、不需要 API key</li>
+          </ul>
+          <div class="tags"><span class="tag">MIT</span><span class="tag">Manifest V3</span><span class="tag">15 KB</span></div>
+          <p style="margin:16px 0 0"><a class="go" href="https://github.com/strange2000/reading-density">看对比数据 →</a></p>
         </div>
       </article>
 

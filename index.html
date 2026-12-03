@@ -72,18 +72,19 @@
   }
   ol.disc b{color:var(--fg-strong); font-weight:600}
   .cards{display:grid; gap:18px}
-  /* 手机端保持单列（默认即是）；桌面端铺成两列，卡片各自高度不拉伸 */
+  /* 手机端保持单列（默认即是）；桌面端铺成两列，同行卡片等高（grid 默认 stretch） */
   @media (min-width:760px){
-    .cards{grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start}
+    .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
   .card{
     border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--panel);
     transition:border-color .18s, transform .18s;
+    display:flex; flex-direction:column;
   }
   .card:hover{border-color:var(--card-hover-line); transform:translateY(-1px)}
   .card .thumb{display:block; border-bottom:1px solid var(--line)}
   .card .thumb img{display:block; width:100%; height:auto; aspect-ratio:2/1; object-fit:cover}
-  .card .body{padding:20px 22px 22px}
+  .card .body{padding:20px 22px 22px; flex:1; display:flex; flex-direction:column}
   .card h3{margin:0 0 8px; font-size:19px; letter-spacing:-.01em}
   .card h3 code{font:500 13px/1 var(--mono); color:var(--dim); margin-left:8px; letter-spacing:0}
   .card p{margin:0 0 14px; color:var(--body-text); font-size:15px}
@@ -94,6 +95,7 @@
   }
   .facts{margin:0; padding:0; list-style:none; font:13px/1.9 var(--mono); color:var(--mono-dim)}
   .facts li::before{content:"· "; color:var(--warn)}
+  .go-row{margin:20px 0 0; display:flex; align-items:flex-end; flex:1}
   .go{font:500 14px/1 var(--mono); color:var(--accent)}
   footer{border-top:1px solid var(--line); padding:30px 0 56px; color:var(--dim); font:13px/1.9 var(--mono)}
   footer a{color:var(--mono-dim)}
@@ -168,7 +170,7 @@
             <li>10 条自查每条一次 grep 可验 · 全量中英双语</li>
           </ul>
           <div class="tags"><span class="tag">MIT</span><span class="tag">defect patterns</span><span class="tag">EN / 中文</span></div>
-          <p style="margin:0"><a class="go" href="https://github.com/strange2000/awesome-dsh">看这份地图 →</a></p>
+          <p class="go-row"><a class="go" href="https://github.com/strange2000/awesome-dsh">看这份地图 →</a></p>
         </div>
       </article>
 
@@ -187,7 +189,7 @@
             <li>settings.section 共享 id 冲突 · 4 条 —— 插件注册扫描器（dsh-web · dsh-archive-manager）</li>
             <li>dsh-desktop / dsh-ntr / our-free-model · 5 条 —— 升级激活审计器</li>
           </ul>
-          <p style="margin:16px 0 0"><a class="go" href="https://github.com/strange2000/dsh-repro">查看报告与脚本 →</a></p>
+          <p class="go-row"><a class="go" href="https://github.com/strange2000/dsh-repro">查看报告与脚本 →</a></p>
         </div>
       </article>
 
@@ -205,7 +207,7 @@
             <li>exFAT 无日志：崩溃后库看着正常，写满才发现早坏了</li>
           </ul>
           <div class="tags"><span class="tag">MIT</span><span class="tag">zero-dependency</span><span class="tag">protocol v0</span></div>
-          <p style="margin:0"><a class="go" href="https://github.com/strange2000/mneme-dual-boot">协议与实测数据 →</a></p>
+          <p class="go-row"><a class="go" href="https://github.com/strange2000/mneme-dual-boot">协议与实测数据 →</a></p>
         </div>
       </article>
 
@@ -218,7 +220,7 @@
             收掉 36px 遗留空带，会话列表多显示 6 条。不碰颜色、材质、字体，只在侧边栏展开态生效。
           </p>
           <div class="tags"><span class="tag">纯 CSS</span><span class="tag">零插件依赖</span><span class="tag">MIT</span><span class="tag">CI 校验</span></div>
-          <p style="margin:0"><a class="go" href="https://github.com/strange2000/dsh-tight-sidebar">安装与回滚说明 →</a></p>
+          <p class="go-row"><a class="go" href="https://github.com/strange2000/dsh-tight-sidebar">安装与回滚说明 →</a></p>
         </div>
       </article>
 
@@ -240,7 +242,7 @@
             <li>标题闸 <code>--留</code> / <code>--剔</code> 传正则筛结果；网盘内置主备两台，主实例没货才换台</li>
           </ul>
           <div class="tags"><span class="tag">MIT</span><span class="tag">curl + shell</span><span class="tag">EN / 中文</span></div>
-          <p style="margin:16px 0 0"><a class="go" href="https://github.com/strange2000/resource-search-lite">看用法 →</a></p>
+          <p class="go-row"><a class="go" href="https://github.com/strange2000/resource-search-lite">看用法 →</a></p>
         </div>
       </article>
 
@@ -259,7 +261,7 @@
             <li>纯本地：没有 fetch、没有统计、没有账号；关掉页面内容还在</li>
           </ul>
           <div class="tags"><span class="tag">MIT</span><span class="tag">13 KB 单文件</span><span class="tag">不联网</span></div>
-          <p style="margin:16px 0 0"><a class="go" href="https://github.com/strange2000/link-tidy">看用法 →</a></p>
+          <p class="go-row"><a class="go" href="https://github.com/strange2000/link-tidy">看用法 →</a></p>
         </div>
       </article>
 
@@ -278,7 +280,7 @@
             <li>纯本地：不联网、不上传、不需要 API key</li>
           </ul>
           <div class="tags"><span class="tag">MIT</span><span class="tag">Manifest V3</span><span class="tag">15 KB</span></div>
-          <p style="margin:16px 0 0"><a class="go" href="https://github.com/strange2000/reading-density">看对比数据 →</a></p>
+          <p class="go-row"><a class="go" href="https://github.com/strange2000/reading-density">看对比数据 →</a></p>
         </div>
       </article>
 
@@ -296,7 +298,7 @@
             <li>MIT：随便用、随便改，也可以自己再画一张放进来</li>
           </ul>
           <div class="tags"><span class="tag">MIT</span><span class="tag">512 × 512</span><span class="tag">transparent PNG</span></div>
-          <p style="margin:16px 0 0"><a class="go" href="https://github.com/strange2000/bark-icons">看这两个图标 →</a></p>
+          <p class="go-row"><a class="go" href="https://github.com/strange2000/bark-icons">看这两个图标 →</a></p>
         </div>
       </article>
 
@@ -315,7 +317,7 @@
             <li>全量中英双语；源码里没有写死 Key，也不上传 Key</li>
           </ul>
           <div class="tags"><span class="tag">MIT</span><span class="tag">v0.1.2</span><span class="tag">macOS</span><span class="tag">EN / 中文</span></div>
-          <p style="margin:16px 0 0"><a class="go" href="https://github.com/strange2000/bob-mimo-tts">看安装与排障 →</a></p>
+          <p class="go-row"><a class="go" href="https://github.com/strange2000/bob-mimo-tts">看安装与排障 →</a></p>
         </div>
       </article>
 
@@ -334,7 +336,7 @@
             <li>全量中英双语；源码里没有写死 Key，也不上传 Key</li>
           </ul>
           <div class="tags"><span class="tag">MIT</span><span class="tag">v0.1.0</span><span class="tag">Windows</span><span class="tag">EN / 中文</span></div>
-          <p style="margin:16px 0 0"><a class="go" href="https://github.com/strange2000/pot-mimo-tts">看安装与排障 →</a></p>
+          <p class="go-row"><a class="go" href="https://github.com/strange2000/pot-mimo-tts">看安装与排障 →</a></p>
         </div>
       </article>
 

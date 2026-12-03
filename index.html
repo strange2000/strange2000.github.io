@@ -76,6 +76,15 @@
   @media (min-width:760px){
     .wrap{max-width:1180px}
     .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+    /* 桌面端字号回到正常阅读尺寸：手机端为省空间压小的一档在这里放开 */
+    .lede{font-size:20px; max-width:760px}
+    h2{font-size:14px}
+    .meta{font-size:14px}
+    .card h3{font-size:20px}
+    .card p{font-size:16px}
+    .facts{font-size:14px}
+    .tag{font-size:13px}
+    footer{font-size:14px}
   }
   .card{
     border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--panel);

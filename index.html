@@ -72,6 +72,10 @@
   }
   ol.disc b{color:var(--fg-strong); font-weight:600}
   .cards{display:grid; gap:18px}
+  /* 手机端保持单列（默认即是）；桌面端铺成两列，卡片各自高度不拉伸 */
+  @media (min-width:760px){
+    .cards{grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start}
+  }
   .card{
     border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--panel);
     transition:border-color .18s, transform .18s;

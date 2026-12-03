@@ -1,7 +1,7 @@
 # strange2000.github.io — personal landing page
 
 <p align="center">
-  <img src="assets/og-image.png" alt="Nine project cards for 陌生壬 · strange2000" width="100%">
+  <img src="assets/og-image.png" alt="Ten project cards for 陌生壬 · strange2000" width="100%">
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@ Live: <https://strange2000.github.io/>
 `index.html` is the whole site: no build step, no backend, no dependencies. Pushing to `main` publishes it through GitHub Pages. The page contains:
 
 - a short intro and my "three rules for reporting an issue" (read-only forensics / controlled experiment / a minimal fix);
-- "What I'm working on" — nine project cards, each with a thumbnail linking to its repository;
+- "What I'm working on" — ten project cards, each with a thumbnail linking to its repository;
 - system-following light/dark theme via `prefers-color-scheme`.
 
 ## Preview locally
@@ -37,12 +37,12 @@ python3 -m http.server 8000
 | Path | Purpose |
 |---|---|
 | `index.html` | The page itself, including og/twitter share tags |
-| `assets/*.png` | Nine project-card thumbnails + `og-image.png` (the share preview) |
+| `assets/*.png` | Ten project-card thumbnails + `og-image.png` (the share preview) |
 | `README.md` / `README.en.md` | This document |
 
 ## Projects listed
 
-awesome-dsh · dsh-repro · mneme-dual-boot · dsh-tight-sidebar · resource-search-lite · link-tidy · reading-density · bark-icons · bob-mimo-tts
+awesome-dsh · dsh-repro · mneme-dual-boot · dsh-tight-sidebar · resource-search-lite · link-tidy · reading-density · bark-icons · bob-mimo-tts · pot-mimo-tts
 
 Each project's write-up lives in its own repository; this page is only the index.
 

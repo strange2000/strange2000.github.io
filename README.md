@@ -1,7 +1,7 @@
 # 陌生壬 · strange2000 —— 个人落地页
 
 <p align="center">
-  <img src="assets/og-image.png" alt="陌生壬 · strange2000 的九张项目卡" width="100%">
+  <img src="assets/og-image.png" alt="陌生壬 · strange2000 的十张项目卡" width="100%">
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 `index.html` 就是整个站点，没有构建步骤、没有后端、没有依赖。推到 `main` 后由 GitHub Pages 自动发布。页面包含：
 
 - 一段自我介绍与「报 issue 的三条纪律」（只读取证 / 对照实验 / 给最小修法）；
-- 「在做的东西」——9 张项目卡，每张配一张缩略图，链到对应仓库；
+- 「在做的东西」——10 张项目卡，每张配一张缩略图，链到对应仓库；
 - 跟随系统的浅色 / 深色主题（`prefers-color-scheme`）。
 
 ## 本地预览
@@ -37,12 +37,12 @@ python3 -m http.server 8000
 | 路径 | 作用 |
 |---|---|
 | `index.html` | 页面本体（含 og/twitter 分享标签） |
-| `assets/*.png` | 9 张项目卡缩略图 + `og-image.png`（分享时显示的门面图） |
+| `assets/*.png` | 10 张项目卡缩略图 + `og-image.png`（分享时显示的门面图） |
 | `README.md` / `README.en.md` | 本说明 |
 
 ## 收录的项目
 
-awesome-dsh · dsh-repro · mneme-dual-boot · dsh-tight-sidebar · resource-search-lite · link-tidy · reading-density · bark-icons · bob-mimo-tts
+awesome-dsh · dsh-repro · mneme-dual-boot · dsh-tight-sidebar · resource-search-lite · link-tidy · reading-density · bark-icons · bob-mimo-tts · pot-mimo-tts
 
 每个项目的正文都在它自己的仓库里，本页只做索引。
 

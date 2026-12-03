@@ -74,6 +74,7 @@
   .cards{display:grid; gap:18px}
   /* 手机端保持单列（默认即是）；桌面端铺成两列，同行卡片等高（grid 默认 stretch） */
   @media (min-width:760px){
+    .wrap{max-width:1180px}
     .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
   .card{

@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://strange2000.github.io/assets/og-image.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
-<meta property="og:image:alt" content="陌生壬 · strange2000：10 个项目，全量中英双语与自定义社交卡">
+<meta property="og:image:alt" content="陌生壬 · strange2000：11 个项目，全量中英双语与自定义社交卡">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://strange2000.github.io/assets/og-image.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230d1117'/><text y='72' x='50' font-size='58' text-anchor='middle' fill='%232f81f7' font-family='sans-serif'>陌</text></svg>">
@@ -347,6 +347,25 @@
           </ul>
           <div class="tags"><span class="tag">MIT</span><span class="tag">v0.1.0</span><span class="tag">Windows</span><span class="tag">EN / 中文</span></div>
           <p class="go-row"><a class="go" href="https://github.com/strange2000/pot-mimo-tts">看安装与排障 →</a></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="https://github.com/strange2000/sayit-workbuddy2api-asr"><img src="assets/sayit-workbuddy2api-asr.png" alt="sayit-workbuddy2api-asr：给 SayIt 接上本机 WorkBuddy2API 实时听写" loading="lazy"></a>
+        <div class="body">
+          <h3>sayit-workbuddy2api-asr <code>SayIt 实时听写桥接</code></h3>
+          <p>
+            给「说吧! / SayIt」用的 Provider Plugin（API v5）：把本机 <strong>WorkBuddy2API</strong> 的
+            <code>/v1/audio/transcriptions</code> 接成 SayIt 的实时听写模型。麦克风 PCM 按 20 秒分段、
+            补 44 字节 RIFF/WAVE 头后 multipart 上传，顺序发出 <code>final</code> 事件。
+          </p>
+          <ul class="facts">
+            <li>API Key 存在 SayIt 的 vault，仓库不含密钥；只依赖本机 Node 运行时</li>
+            <li>403 <code>asr_disabled</code> 透传可操作错误提示；单元契约测试覆盖 WAV / 分段 / 凭证 / 取消</li>
+            <li><code>workbuddy-live</code> 只是占位模型 ID，不伪装成可选多模型</li>
+          </ul>
+          <div class="tags"><span class="tag">MIT</span><span class="tag">v0.1.0</span><span class="tag">Windows</span><span class="tag">EN / 中文</span></div>
+          <p class="go-row"><a class="go" href="https://github.com/strange2000/sayit-workbuddy2api-asr">看安装与排障 →</a></p>
         </div>
       </article>
 

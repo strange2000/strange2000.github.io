@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://strange2000.github.io/assets/og-image.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
-<meta property="og:image:alt" content="陌生壬 · strange2000：11 个项目，全量中英双语与自定义社交卡">
+<meta property="og:image:alt" content="陌生壬 · strange2000：12 个项目，全量中英双语与自定义社交卡">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://strange2000.github.io/assets/og-image.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230d1117'/><text y='72' x='50' font-size='58' text-anchor='middle' fill='%232f81f7' font-family='sans-serif'>陌</text></svg>">
@@ -319,14 +319,14 @@
           <p>
             一个 <strong>Bob 语音合成插件</strong>，把小米 MiMo TTS 接进 Bob：填自己的 API Key，
             直接在 Bob 里朗读任意文本。插件<strong>直连小米官方 API</strong>，音频 base64 原样交给 Bob 播放 ——
-            不要 Docker、不要常驻本地代理，API Key 不经过任何中间层。
+            不要 Docker、不要常驻本地代理，API Key 不经过任何中间层。v0.1.4 起还能一键切到<strong>本地离线服务</strong>（<code>koe-tts-panel</code>，免 Key）或自定义接口。
           </p>
           <ul class="facts">
             <li>Bob 0.5.0+ 兼容（已在 0.10.3 实测出声），零第三方依赖</li>
             <li>8 种音色 + 自然语言风格指令（温柔、慢速、东北话…），mp3 / wav 可选</li>
             <li>全量中英双语；源码里没有写死 Key，也不上传 Key</li>
           </ul>
-          <div class="tags"><span class="tag">MIT</span><span class="tag">v0.1.2</span><span class="tag">macOS</span><span class="tag">EN / 中文</span></div>
+          <div class="tags"><span class="tag">MIT</span><span class="tag">v0.1.4</span><span class="tag">macOS</span><span class="tag">EN / 中文</span></div>
           <p class="go-row"><a class="go" href="https://github.com/strange2000/bob-mimo-tts">看安装与排障 →</a></p>
         </div>
       </article>
@@ -338,14 +338,14 @@
           <p>
             一个 <strong>Pot 语音合成插件</strong>，把小米 MiMo TTS 接进 Windows 版 Pot：填上自己的 API Key，
             翻译完直接朗读。跟上面的 <code>bob-mimo-tts</code> 是姐妹项目 —— 一个给 Bob（macOS），一个给 Pot（Windows）。
-            同样<strong>直连小米官方 API</strong>，不要 Docker、不要常驻本地代理。
+            同样<strong>直连小米官方 API</strong>，不要 Docker、不要常驻本地代理；v0.1.4 起也支持一键切到<strong>本地离线服务</strong>（<code>koe-tts-panel</code>，免 Key）。
           </p>
           <ul class="facts">
             <li>Windows 版 Pot 3.x 实测（已在 3.x 装好并出声），零第三方依赖</li>
             <li>8 种音色 + 自然语言风格指令（开心、温柔、东北话…），API Key 只在本地读</li>
             <li>全量中英双语；源码里没有写死 Key，也不上传 Key</li>
           </ul>
-          <div class="tags"><span class="tag">MIT</span><span class="tag">v0.1.0</span><span class="tag">Windows</span><span class="tag">EN / 中文</span></div>
+          <div class="tags"><span class="tag">MIT</span><span class="tag">v0.1.4</span><span class="tag">Windows</span><span class="tag">EN / 中文</span></div>
           <p class="go-row"><a class="go" href="https://github.com/strange2000/pot-mimo-tts">看安装与排障 →</a></p>
         </div>
       </article>
@@ -366,6 +366,26 @@
           </ul>
           <div class="tags"><span class="tag">MIT</span><span class="tag">v0.1.0</span><span class="tag">Windows</span><span class="tag">EN / 中文</span></div>
           <p class="go-row"><a class="go" href="https://github.com/strange2000/sayit-workbuddy2api-asr">看安装与排障 →</a></p>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="thumb" href="https://github.com/strange2000/koe-tts-panel"><img src="assets/koe-tts-panel.png" alt="koe-tts-panel：纯 Rust 单文件离线多语种语音面板与本地 TTS 服务" loading="lazy"></a>
+        <div class="body">
+          <h3>koe-tts-panel <code>离线语音面板</code></h3>
+          <p>
+            <strong>纯 Rust 单文件</strong>、免 Python / Docker、纯 CPU 离线运行的多语种（中 / 英 / 日）桌面语音面板与本地 TTS 服务端。
+            双击即用：既能当本地离线配音软件试听导出 <code>.wav</code>，也能静默驻留托盘 / 菜单栏，
+            用 <strong>OpenAI TTS</strong>（<code>/v1/audio/speech</code>）与 <strong>MiMo TTS</strong>（<code>/v1/chat/completions</code>）
+            双协议给 DSH、Pot、Bob、Cherry Studio、SillyTavern、Open WebUI 等供电。
+          </p>
+          <ul class="facts">
+            <li>Windows WinUI 3 + Mica · macOS 原生毛玻璃侧栏 · 通用 Web 界面，三端同一份内核</li>
+            <li>内置 <code>mili-tts</code> v0.3（中 / 英）与 <code>chibi-tts</code>（日语按需懒加载）；纯 CPU 合成 17–30× 实时，关窗后约 80 MB 内存、0% CPU</li>
+            <li>100% 本地离线、零凭证零外传；另带 MCP Server（<code>koe-tts-panel mcp</code>），代码与模型 Apache-2.0</li>
+          </ul>
+          <div class="tags"><span class="tag">Apache-2.0</span><span class="tag">v0.2.3</span><span class="tag">Pure Rust</span><span class="tag">Windows / macOS / Linux</span><span class="tag">EN / 中文</span></div>
+          <p class="go-row"><a class="go" href="https://github.com/strange2000/koe-tts-panel">看安装与下载 →</a></p>
         </div>
       </article>
 
